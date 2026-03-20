@@ -1,0 +1,18 @@
+/* App-specific styles can be added here */
+:root {
+  --main-bg-light: #d2d3db;
+  --card-bg-light: #fafafa;
+  --user-image-bg-light: #9394a5;
+  --button-bg-light: #002f47;
+  --text-color-light: #9394a5;
+  --bg-spacer-light: #e4e5f1;
+  --button-text-color-light: #ccd5da;
+
+  --main-bg-dark: #002f47;
+  --card-bg-dark: #0e415a;
+  --user-image-bg-dark: #99abb5;
+  --button-bg-dark: #002f47;
+  --text-color-dark: #809cad;
+  --bg-spacer-dark: #264b5f;
+  --button-text-color-dark: #5e7481;
+}
